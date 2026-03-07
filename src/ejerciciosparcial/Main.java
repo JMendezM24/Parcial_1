@@ -71,14 +71,14 @@ public class Main {
 
         double suma = 0;
         double calificacion;
-   }
-
+   
+    
         double promedio = suma / 5;
 
         // Mostrar con 2 decimales
         System.out.printf("El promedio es: %.2f\n", promedio);{
         for (int i = 1; i <= 5; i++) {
-        }
+        
             // Validar que la calificacion sea entre 0 y 100
             do {
                 System.out.print("Ingrese calificacion " + i + ": ");
@@ -86,7 +86,9 @@ public class Main {
             } while (calificacion < 0 || calificacion > 100);
 
             suma += calificacion;
-        }  	    
+        } 	  
+     }
+   }
         // -----------------------------------------
         // 3. Generar correo institucional
         // -----------------------------------------
